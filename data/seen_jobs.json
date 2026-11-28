@@ -6730,5 +6730,53 @@
     "company": "Abenis",
     "score": 45,
     "notified_at": "2026-11-27T21:52:27.116Z"
+  },
+  "ulvior::desarrollador full-stack junior con ia": {
+    "title": "Desarrollador Full-Stack Junior con IA",
+    "company": "Ulvior",
+    "score": 35,
+    "notified_at": "2026-11-28T20:48:32.797Z"
+  },
+  "ulvior::desarrollador/a full-stack (nestjs + angular/react)": {
+    "title": "Desarrollador/a Full-Stack (NestJS + Angular/React)",
+    "company": "Ulvior",
+    "score": 55,
+    "notified_at": "2026-11-28T20:48:32.806Z"
+  },
+  "workcapit::desarrollador backend (nodejs + gcp)": {
+    "title": "Desarrollador Backend (NodeJS + GCP)",
+    "company": "WorkCapIT",
+    "score": 65,
+    "notified_at": "2026-11-28T20:48:35.248Z"
+  },
+  "stefanini latam::backend developer (node.js / typescript)": {
+    "title": "Backend Developer (Node.js / TypeScript)",
+    "company": "Stefanini Latam",
+    "score": 55,
+    "notified_at": "2026-11-28T20:48:35.255Z"
+  },
+  "nutrandes spa::practica profesional de analista programador / informatica": {
+    "title": "Práctica Profesional de Analista Programador / Informática",
+    "company": "Nutrandes SpA",
+    "score": 20,
+    "notified_at": "2026-11-28T20:48:55.547Z"
+  },
+  "cuidado inteligente::programador/a - desarrolla soluciones y optimiza sistemas": {
+    "title": "Programador/a - Desarrolla Soluciones y Optimiza Sistemas",
+    "company": "Cuidado inteligente",
+    "score": 15,
+    "notified_at": "2026-11-28T20:48:55.560Z"
+  },
+  "seidor::desarrollador backend semi senior. contrato indefinido": {
+    "title": "Desarrollador backend Semi Senior. Contrato Indefinido",
+    "company": "SEIDOR",
+    "score": 50,
+    "notified_at": "2026-11-28T20:48:56.566Z"
+  },
+  "stefanini latam::desarrollador/a middleware - back end": {
+    "title": "Desarrollador/a Middleware - Back End",
+    "company": "Stefanini Latam",
+    "score": 50,
+    "notified_at": "2026-11-28T20:48:56.580Z"
   }
 }
