@@ -6778,5 +6778,65 @@
     "company": "Stefanini Latam",
     "score": 50,
     "notified_at": "2026-11-28T20:48:56.580Z"
+  },
+  "cenac::desarrollador/a semi senior full-stack": {
+    "title": "Desarrollador/a Semi Senior Full-Stack",
+    "company": "cenac",
+    "score": 40,
+    "notified_at": "2026-11-29T21:12:47.993Z"
+  },
+  "imagemaker::desarrollador full-stack java / angular 2+ cl": {
+    "title": "Desarrollador Full-Stack Java / Angular 2+ Cl",
+    "company": "Imagemaker",
+    "score": 35,
+    "notified_at": "2026-11-29T21:12:47.998Z"
+  },
+  "uss::fullstack semi senior (3–5 anos) - presencial las condes": {
+    "title": "Fullstack Semi Senior (3–5 años) - Presencial Las Condes",
+    "company": "Uss",
+    "score": 65,
+    "notified_at": "2026-11-29T21:12:48.003Z"
+  },
+  "valor unico::desarrollador full stack cloud ia - aws cloud e inteligencia artificial": {
+    "title": "Desarrollador Full Stack Cloud IA - AWS Cloud e Inteligencia Artificial",
+    "company": "Valor Unico",
+    "score": 100,
+    "notified_at": "2026-11-29T21:12:48.007Z"
+  },
+  "ulvior::desarrollador full-stack java / angular 2+ cl": {
+    "title": "Desarrollador Full-Stack Java / Angular 2+ Cl",
+    "company": "Ulvior",
+    "score": 35,
+    "notified_at": "2026-11-29T21:12:48.013Z"
+  },
+  "mercado libre::ingeniero backend con genai (go/node.js) – hybrid": {
+    "title": "Ingeniero Backend con GenAI (Go/Node.js) – Hybrid",
+    "company": "Mercado Libre",
+    "score": 45,
+    "notified_at": "2026-11-29T21:13:06.611Z"
+  },
+  "conkord::developer .net": {
+    "title": "Developer .Net",
+    "company": "Conkord",
+    "score": 20,
+    "notified_at": "2026-11-29T21:13:08.492Z"
+  },
+  "banco de chile::desarrollador experto fullstack - centro de agilidad": {
+    "title": "Desarrollador Experto Fullstack - Centro de Agilidad",
+    "company": "Banco de Chile",
+    "score": 70,
+    "notified_at": "2026-11-29T21:13:08.497Z"
+  },
+  "magnet::desarrollador web full-stack junior (python/django+react)": {
+    "title": "Desarrollador Web Full-Stack Junior (Python/Django+React)",
+    "company": "Magnet",
+    "score": 25,
+    "notified_at": "2026-11-29T21:13:14.434Z"
+  },
+  "ulvior::desarrollador full-stack junior (python, django, react)": {
+    "title": "Desarrollador Full-Stack Junior (Python, Django, React)",
+    "company": "Ulvior",
+    "score": 85,
+    "notified_at": "2026-11-29T21:13:14.438Z"
   }
 }
