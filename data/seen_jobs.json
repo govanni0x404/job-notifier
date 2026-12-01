@@ -6838,5 +6838,41 @@
     "company": "Ulvior",
     "score": 85,
     "notified_at": "2026-11-29T21:13:14.438Z"
+  },
+  "agenciase::desarrollador full-stack junior - movilidad sostenible": {
+    "title": "Desarrollador Full-Stack Junior - Movilidad Sostenible",
+    "company": "AgenciaSE",
+    "score": 20,
+    "notified_at": "2026-12-01T03:41:26.640Z"
+  },
+  "tcit::full-stack developer gcp (ing...": {
+    "title": "Full-Stack Developer GCP (Ing...",
+    "company": "TCIT",
+    "score": 25,
+    "notified_at": "2026-12-01T03:41:26.647Z"
+  },
+  "bctecnologia::desarrollador full stack - presencial": {
+    "title": "Desarrollador Full Stack - Presencial",
+    "company": "BCTecnología",
+    "score": 100,
+    "notified_at": "2026-12-01T03:41:26.654Z"
+  },
+  "inovabiz::desarrollador de back-end": {
+    "title": "Desarrollador de back-end",
+    "company": "INOVABIZ",
+    "score": 35,
+    "notified_at": "2026-12-01T03:41:37.658Z"
+  },
+  "turbus::desarrollador/a fullstack semi senior": {
+    "title": "Desarrollador/a Fullstack Semi Senior",
+    "company": "Turbus",
+    "score": 45,
+    "notified_at": "2026-12-01T03:41:37.662Z"
+  },
+  "macal::ingeniero/a de software full-stack": {
+    "title": "Ingeniero/a de Software Full-Stack",
+    "company": "Macal",
+    "score": 50,
+    "notified_at": "2026-12-01T03:41:37.667Z"
   }
 }
