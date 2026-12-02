@@ -6874,5 +6874,53 @@
     "company": "Macal",
     "score": 50,
     "notified_at": "2026-12-01T03:41:37.667Z"
+  },
+  "bc tecnologia::desarrollador full-stack: frontend & datos — 100% remoto": {
+    "title": "Desarrollador Full-Stack: Frontend & Datos — 100% Remoto",
+    "company": "BC Tecnología",
+    "score": 30,
+    "notified_at": "2026-12-02T11:40:17.706Z"
+  },
+  "de lei interim::fullstack developer java / angular - cl": {
+    "title": "FullStack Developer Java / Angular - CL",
+    "company": "De Lei Interim",
+    "score": 35,
+    "notified_at": "2026-12-02T11:40:17.713Z"
+  },
+  "importante empresa del sector::software engineer full stack (.net core / react) para empresa retail las condes": {
+    "title": "Software Engineer Full Stack (.NET Core / React) para empresa Retail Las Condes",
+    "company": "Importante empresa del sector",
+    "score": 80,
+    "notified_at": "2026-12-02T11:40:17.729Z"
+  },
+  "witi::full-stack dev (nestjs + angular/react) — remote chile": {
+    "title": "Full-Stack Dev (NestJS + Angular/React) — Remote Chile",
+    "company": "WiTI",
+    "score": 15,
+    "notified_at": "2026-12-02T11:40:17.738Z"
+  },
+  "grupo falabella::back end software engineer": {
+    "title": "Back End Software Engineer",
+    "company": "Grupo Falabella",
+    "score": 50,
+    "notified_at": "2026-12-02T11:40:28.073Z"
+  },
+  "forcast::practica en desarrollo de software: web, movil y escritorio": {
+    "title": "Práctica en Desarrollo de Software: Web, Móvil y Escritorio",
+    "company": "Forcast",
+    "score": 15,
+    "notified_at": "2026-12-02T11:40:28.078Z"
+  },
+  "apiux tech::desarrollador .net - senior": {
+    "title": "Desarrollador .NET - Senior",
+    "company": "Apiux Tech",
+    "score": 55,
+    "notified_at": "2026-12-02T11:40:28.083Z"
+  },
+  "acid labs::desarrolladores full-stack javascript": {
+    "title": "Desarrolladores Full-Stack JavaScript",
+    "company": "Acid Labs",
+    "score": 75,
+    "notified_at": "2026-12-02T11:40:29.665Z"
   }
 }
