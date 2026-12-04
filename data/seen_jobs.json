@@ -7036,5 +7036,41 @@
     "company": "BC Tecnología",
     "score": 30,
     "notified_at": "2026-12-03T15:44:25.724Z"
+  },
+  "grupo sud::desarrollador(a) full-stack": {
+    "title": "Desarrollador(a) Full-Stack",
+    "company": "GRUPO SUD",
+    "score": 70,
+    "notified_at": "2026-12-04T21:25:46.993Z"
+  },
+  "3it::full-stack (angular 17+ java + spring boot)": {
+    "title": "Full-Stack (Angular 17+ Java + Spring Boot)",
+    "company": "3IT",
+    "score": 5,
+    "notified_at": "2026-12-04T21:25:46.998Z"
+  },
+  "actionhub::ingeniero backend senior | node.js, nestjs y microservicios": {
+    "title": "Ingeniero Backend Senior | Node.js, NestJS y Microservicios",
+    "company": "Actionhub",
+    "score": 50,
+    "notified_at": "2026-12-04T21:25:47.740Z"
+  },
+  "bairesdev::remote node.js & react engineer | flexible hours": {
+    "title": "Remote Node.js & React Engineer | Flexible Hours",
+    "company": "BairesDev",
+    "score": 75,
+    "notified_at": "2026-12-04T21:25:47.745Z"
+  },
+  "prosegur::analista en programacion de rutas para trabajar en renca": {
+    "title": "Analista en Programación de Rutas para trabajar en Renca",
+    "company": "Prosegur",
+    "score": 0,
+    "notified_at": "2026-12-04T21:25:48.577Z"
+  },
+  "manpower chile::analista tecnico software engineer": {
+    "title": "Analista Técnico Software Engineer",
+    "company": "Manpower Chile",
+    "score": 15,
+    "notified_at": "2026-12-04T21:25:49.979Z"
   }
 }
