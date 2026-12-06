@@ -7078,5 +7078,137 @@
     "company": "Deloitte",
     "score": 50,
     "notified_at": "2026-12-05T21:12:31.191Z"
+  },
+  "eva-learning::desarrollador/a full stack senior java": {
+    "title": "Desarrollador/a Full Stack Senior JAVA",
+    "company": "EVA-Learning",
+    "score": 25,
+    "notified_at": "2026-12-06T21:09:14.479Z"
+  },
+  "factor it::desarrollador full-stack senior": {
+    "title": "Desarrollador Full-Stack Senior",
+    "company": "Factor IT",
+    "score": 45,
+    "notified_at": "2026-12-06T21:09:14.486Z"
+  },
+  "duoc uc::docente -desarrollo fullstack iii - antonio varas - diurno - duoc uc": {
+    "title": "Docente -Desarrollo Fullstack III - Antonio Varas - Diurno - Duoc UC",
+    "company": "Duoc UC",
+    "score": 15,
+    "notified_at": "2026-12-06T21:09:14.492Z"
+  },
+  "factor it::desarrollador full-stack senior full time": {
+    "title": "Desarrollador Full-Stack Senior Full time",
+    "company": "Factor IT",
+    "score": 45,
+    "notified_at": "2026-12-06T21:09:14.497Z"
+  },
+  "magnet spa::desarrollador/a full-stack junior | crea soluciones web desde cero": {
+    "title": "Desarrollador/a Full-Stack Junior | Crea Soluciones Web desde Cero",
+    "company": "Magnet SPA",
+    "score": 40,
+    "notified_at": "2026-12-06T21:09:14.506Z"
+  },
+  "tecnova::desarrollador full stack .net y angular | proyectos innovadores": {
+    "title": "Desarrollador Full Stack .NET y Angular | Proyectos Innovadores",
+    "company": "Tecnova",
+    "score": 15,
+    "notified_at": "2026-12-06T21:09:14.512Z"
+  },
+  "coderlab spa::desarrollador backend (nodejs, nestjs, golang, javascript y typescript.) - hibrido en santiago": {
+    "title": "Desarrollador Backend (NodeJS, NestJS, Golang, JavaScript y TypeScript.) - Hibrido en Santiago",
+    "company": "CODERLAB SPA",
+    "score": 70,
+    "notified_at": "2026-12-06T21:09:15.781Z"
+  },
+  "c&c consultores::practica analista programador – 100% remota regiones - hibrida -remota santiago": {
+    "title": "Práctica Analista Programador – 100% Remota Regiones - Hibrida -Remota Santiago",
+    "company": "C&C Consultores",
+    "score": 0,
+    "notified_at": "2026-12-06T21:09:17.445Z"
+  },
+  "ecm::se ofrece practica ingenieria en informatica": {
+    "title": "Se Ofrece Practica Ingenieria en informatica",
+    "company": "ECM",
+    "score": 0,
+    "notified_at": "2026-12-06T21:09:17.451Z"
+  },
+  "talento pro::analista progamador - huachuraba": {
+    "title": "Analista Progamador -  Huachuraba",
+    "company": "Talento Pro",
+    "score": 85,
+    "notified_at": "2026-12-06T21:09:17.457Z"
+  },
+  "seleccion talento pro::analista programador node.js / react - huechuraba": {
+    "title": "Analista Programador Node.js / React - Huechuraba",
+    "company": "Selección Talento Pro",
+    "score": 100,
+    "notified_at": "2026-12-06T21:09:17.462Z"
+  },
+  "seleccion talento pro::analista programador backend & apis - presencial": {
+    "title": "Analista Programador Backend & APIs - Presencial",
+    "company": "Selección Talento Pro",
+    "score": 20,
+    "notified_at": "2026-12-06T21:09:17.467Z"
+  },
+  "forcast.::practica en desarrollo de software e innovacion digital": {
+    "title": "Práctica en Desarrollo de Software e Innovación Digital",
+    "company": "Forcast.",
+    "score": 20,
+    "notified_at": "2026-12-06T21:09:19.118Z"
+  },
+  "3it::desarrollador front-end": {
+    "title": "Desarrollador Front-end",
+    "company": "3IT",
+    "score": 35,
+    "notified_at": "2026-12-06T21:09:19.125Z"
+  },
+  "empresa confidencial::desarrollador back-end junior": {
+    "title": "Desarrollador Back-end Junior",
+    "company": "Empresa Confidencial",
+    "score": 45,
+    "notified_at": "2026-12-06T21:09:19.130Z"
+  },
+  "sonda s a::especialista desarrollo software con ia": {
+    "title": "Especialista Desarrollo Software con IA",
+    "company": "SONDA S A",
+    "score": 20,
+    "notified_at": "2026-12-06T21:09:19.136Z"
+  },
+  "ecert::desarrollador(a)": {
+    "title": "Desarrollador(a)",
+    "company": "Ecert",
+    "score": 60,
+    "notified_at": "2026-12-06T21:09:19.143Z"
+  },
+  "valuetech - a ricoh company::ingeniero/a de desarrollo de software": {
+    "title": "Ingeniero/a de Desarrollo de Software",
+    "company": "Valuetech - A RICOH Company",
+    "score": 25,
+    "notified_at": "2026-12-06T21:09:19.150Z"
+  },
+  "ticmoai::desarrollador php": {
+    "title": "Desarrollador php",
+    "company": "TicMoAI",
+    "score": 70,
+    "notified_at": "2026-12-06T21:09:20.623Z"
+  },
+  "grupo sms chile spa::desarrollador .net - proyecto 4 meses": {
+    "title": "Desarrollador .net - Proyecto 4 meses",
+    "company": "GRUPO SMS CHILE SPA",
+    "score": 25,
+    "notified_at": "2026-12-06T21:09:20.631Z"
+  },
+  "kibernum s.a.::desarrollador salesforce marketing cloud": {
+    "title": "Desarrollador Salesforce Marketing cloud",
+    "company": "KIBERNUM S.A.",
+    "score": 20,
+    "notified_at": "2026-12-06T21:09:20.636Z"
+  },
+  "ulvior::desarrollador full-stack java y .net | apis y soluciones web": {
+    "title": "Desarrollador Full-Stack Java y .NET | APIs y Soluciones Web",
+    "company": "Ulvior",
+    "score": 15,
+    "notified_at": "2026-12-06T21:09:20.641Z"
   }
 }
