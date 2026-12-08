@@ -7210,5 +7210,71 @@
     "company": "Ulvior",
     "score": 15,
     "notified_at": "2026-12-06T21:09:20.641Z"
+  },
+  "prosys::desarrollador full stack – .net core blazor oracle": {
+    "title": "Desarrollador Full Stack – .NET Core Blazor Oracle",
+    "company": "Prosys",
+    "score": 20,
+    "notified_at": "2026-12-08T02:51:53.044Z"
+  },
+  "abenis::desarrolladores fullstack": {
+    "title": "Desarrolladores FullStack",
+    "company": "ABENIS",
+    "score": 45,
+    "notified_at": "2026-12-08T02:51:53.059Z"
+  },
+  "agroprime::desarrollador/a full-stack semisenior .net y angular": {
+    "title": "Desarrollador/a Full-Stack Semisenior .NET y Angular",
+    "company": "Agroprime",
+    "score": 30,
+    "notified_at": "2026-12-08T02:51:53.066Z"
+  },
+  "agroprime::desarrollador full-stack .net": {
+    "title": "Desarrollador Full-Stack .NET",
+    "company": "agroprime",
+    "score": 15,
+    "notified_at": "2026-12-08T02:51:53.071Z"
+  },
+  "mercado libre::ai-native backend engineer (ssr) | go/node.js | hybrid chile": {
+    "title": "AI-Native Backend Engineer (Ssr) | Go/Node.js | Hybrid Chile",
+    "company": "Mercado Libre",
+    "score": 45,
+    "notified_at": "2026-12-08T02:51:54.303Z"
+  },
+  "bairesdev::remote principal engineer, node.js & aws architecture": {
+    "title": "Remote Principal Engineer, Node.js & AWS Architecture",
+    "company": "BairesDev",
+    "score": 35,
+    "notified_at": "2026-12-08T02:51:54.318Z"
+  },
+  "abenis::desarrollador full stack react | impacta con tecnologia": {
+    "title": "Desarrollador Full Stack React | Impacta con Tecnología",
+    "company": "Abenis",
+    "score": 45,
+    "notified_at": "2026-12-08T02:51:55.654Z"
+  },
+  "corp::desarrollador(a) full-stack con experiencia en devops (node.js y postgresql).": {
+    "title": "Desarrollador(a) Full-Stack con experiencia en DevOps (Node.js y PostgreSQL).",
+    "company": "CORP",
+    "score": 100,
+    "notified_at": "2026-12-08T02:51:57.150Z"
+  },
+  "sonda::especialista desarrollo software con ia": {
+    "title": "Especialista Desarrollo Software con IA",
+    "company": "SONDA",
+    "score": 20,
+    "notified_at": "2026-12-08T02:51:57.162Z"
+  },
+  "softtek::programador base de datos": {
+    "title": "Programador base de datos",
+    "company": "Softtek",
+    "score": 25,
+    "notified_at": "2026-12-08T02:51:58.482Z"
+  },
+  "ticmoai::desarrollador php - presencial": {
+    "title": "Desarrollador php - Presencial",
+    "company": "TicMoAI",
+    "score": 70,
+    "notified_at": "2026-12-08T02:51:58.494Z"
   }
 }
