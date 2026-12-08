@@ -7276,5 +7276,101 @@
     "company": "TicMoAI",
     "score": 70,
     "notified_at": "2026-12-08T02:51:58.494Z"
+  },
+  "3it::desarrollador(a) full-stack senior java & angular": {
+    "title": "Desarrollador(a) Full-Stack Senior Java & Angular",
+    "company": "3IT",
+    "score": 20,
+    "notified_at": "2026-12-08T23:58:30.785Z"
+  },
+  "progesys::desarrollador full stack importante banco": {
+    "title": "Desarrollador Full Stack Importante Banco",
+    "company": "Progesys",
+    "score": 90,
+    "notified_at": "2026-12-08T23:58:30.791Z"
+  },
+  "perceptual consultores ltda.::programador/a full stack - node.js y angular": {
+    "title": "Programador/a Full Stack - Node.js  y Angular",
+    "company": "Perceptual Consultores Ltda.",
+    "score": 85,
+    "notified_at": "2026-12-08T23:58:30.800Z"
+  },
+  "ulvior::full-stack product engineer, ai-powered & hybrid": {
+    "title": "Full-Stack Product Engineer, AI-Powered & Hybrid",
+    "company": "Ulvior",
+    "score": 5,
+    "notified_at": "2026-12-08T23:58:30.805Z"
+  },
+  "stefanini latam::full stack": {
+    "title": "Full Stack",
+    "company": "Stefanini LATAM",
+    "score": 20,
+    "notified_at": "2026-12-08T23:58:30.809Z"
+  },
+  "tec gurus::full-stack developer | shopify & web applications - xile chile": {
+    "title": "Full-Stack Developer | Shopify & Web Applications - Xile Chile",
+    "company": "Tec Gurus",
+    "score": 80,
+    "notified_at": "2026-12-08T23:58:30.814Z"
+  },
+  "conkord::desarrollador node": {
+    "title": "Desarrollador Node",
+    "company": "CONKORD",
+    "score": 55,
+    "notified_at": "2026-12-08T23:58:32.373Z"
+  },
+  "bairesdev::remote node.js": {
+    "title": "Remote Node.js",
+    "company": "BairesDev",
+    "score": 75,
+    "notified_at": "2026-12-08T23:58:32.386Z"
+  },
+  "valor unico::ingeniero informatico / analista programador – soporte especializado newgen": {
+    "title": "Ingeniero Informático / Analista Programador – Soporte Especializado Newgen",
+    "company": "Valor Unico",
+    "score": 45,
+    "notified_at": "2026-12-08T23:58:33.744Z"
+  },
+  "dimacofi sa::analista programador (bases de datos y analitica)": {
+    "title": "Analista Programador (Bases de Datos y Analítica)",
+    "company": "Dimacofi SA",
+    "score": 100,
+    "notified_at": "2026-12-08T23:58:33.750Z"
+  },
+  "consistor chile::analista programador .net core react": {
+    "title": "Analista Programador .NET Core React",
+    "company": "Consistor Chile",
+    "score": 25,
+    "notified_at": "2026-12-08T23:58:33.757Z"
+  },
+  "confidencial::buscamos desarrollador web, software y automatizacion (a honorarios)": {
+    "title": "Buscamos Desarrollador Web, Software y Automatización (A honorarios)",
+    "company": "Confidencial",
+    "score": 15,
+    "notified_at": "2026-12-08T23:58:35.540Z"
+  },
+  "grupo falabella::senior mobile software engineer - android": {
+    "title": "Senior Mobile Software Engineer - Android",
+    "company": "Grupo Falabella",
+    "score": 5,
+    "notified_at": "2026-12-08T23:58:35.545Z"
+  },
+  "randstad servicios ltda::software engineer jr": {
+    "title": "Software engineer jr",
+    "company": "RANDSTAD SERVICIOS LTDA",
+    "score": 10,
+    "notified_at": "2026-12-08T23:58:35.550Z"
+  },
+  "tata consultancy services limited::it trainee - programador junior": {
+    "title": "IT Trainee - Programador Junior",
+    "company": "Tata Consultancy Services Limited",
+    "score": 15,
+    "notified_at": "2026-12-08T23:58:36.929Z"
+  },
+  "empresa de tecnologia (confidencial)::programadores senior: flutter, react y supabase": {
+    "title": "Programadores senior: Flutter, React y Supabase",
+    "company": "Empresa de tecnología (confidencial)",
+    "score": 40,
+    "notified_at": "2026-12-08T23:58:36.934Z"
   }
 }
