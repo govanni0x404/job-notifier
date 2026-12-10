@@ -7372,5 +7372,41 @@
     "company": "Empresa de tecnología (confidencial)",
     "score": 40,
     "notified_at": "2026-12-08T23:58:36.934Z"
+  },
+  "agileengine::full stack engineer id97638": {
+    "title": "Full Stack Engineer ID97638",
+    "company": "AgileEngine",
+    "score": 70,
+    "notified_at": "2026-12-10T03:59:27.863Z"
+  },
+  "progesys::desarrollador full stack - importante banco": {
+    "title": "Desarrollador Full Stack - Importante Banco",
+    "company": "Progesys",
+    "score": 80,
+    "notified_at": "2026-12-10T03:59:27.867Z"
+  },
+  "xe.com::full stack engineer (senior)": {
+    "title": "Full Stack Engineer (Senior)",
+    "company": "Xe.com",
+    "score": 30,
+    "notified_at": "2026-12-10T03:59:27.876Z"
+  },
+  "genesys global::desarrollador full stack (go y typescript)": {
+    "title": "Desarrollador Full Stack (Go y TypeScript)",
+    "company": "Genesys Global",
+    "score": 95,
+    "notified_at": "2026-12-10T04:02:24.248Z"
+  },
+  "bairesdev::software engineer (react native) - remote work": {
+    "title": "Software Engineer (React Native) - Remote Work",
+    "company": "BairesDev",
+    "score": 55,
+    "notified_at": "2026-12-10T04:02:24.251Z"
+  },
+  "sonda::desarrollador fullstack - presencial puente alto": {
+    "title": "Desarrollador Fullstack - Presencial Puente Alto",
+    "company": "SONDA",
+    "score": 75,
+    "notified_at": "2026-12-10T04:02:24.255Z"
   }
 }
