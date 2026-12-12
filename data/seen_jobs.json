@@ -7498,5 +7498,89 @@
     "company": "TicMoAI",
     "score": 70,
     "notified_at": "2026-12-11T06:29:45.556Z"
+  },
+  "3it::desarrollador full-stack java + angularjs": {
+    "title": "Desarrollador Full-Stack Java + AngularJS",
+    "company": "3IT",
+    "score": 20,
+    "notified_at": "2026-12-12T06:25:57.005Z"
+  },
+  "avos tech | chile::desarrollador fullstack senior": {
+    "title": "Desarrollador Fullstack Senior",
+    "company": "AVOS Tech | Chile",
+    "score": 60,
+    "notified_at": "2026-12-12T06:25:57.014Z"
+  },
+  "corp::desarrollador full-stack/devops node.js | proyecto remoto": {
+    "title": "Desarrollador Full-Stack/DevOps Node.js | Proyecto Remoto",
+    "company": "CORP",
+    "score": 85,
+    "notified_at": "2026-12-12T06:25:57.018Z"
+  },
+  "ulvior::full-stack engineer - cloud & ai": {
+    "title": "Full-Stack Engineer - Cloud & AI",
+    "company": "Ulvior",
+    "score": 60,
+    "notified_at": "2026-12-12T06:25:57.026Z"
+  },
+  "achs servicios::ingeniero analista programador": {
+    "title": "Ingeniero Analista Programador",
+    "company": "Achs Servicios",
+    "score": 15,
+    "notified_at": "2026-12-12T06:26:01.819Z"
+  },
+  "inacap::practica - analista programador / telecomunicaciones - la serena": {
+    "title": "PRÁCTICA - ANALISTA PROGRAMADOR / TELECOMUNICACIONES - LA SERENA",
+    "company": "INACAP",
+    "score": 15,
+    "notified_at": "2026-12-12T06:26:01.828Z"
+  },
+  "leytonmedia::desarrollador/a de software full time": {
+    "title": "Desarrollador/a de Software Full time",
+    "company": "LeytonMedia",
+    "score": 20,
+    "notified_at": "2026-12-12T06:26:03.148Z"
+  },
+  "deloitte::desarrolladores/as java": {
+    "title": "Desarrolladores/as Java",
+    "company": "Deloitte",
+    "score": 30,
+    "notified_at": "2026-12-12T06:26:03.154Z"
+  },
+  "sonda s a::desarrollador sw java (conocimientos spring boot y oracle))": {
+    "title": "Desarrollador SW Java (Conocimientos spring boot y oracle))",
+    "company": "SONDA S A",
+    "score": 20,
+    "notified_at": "2026-12-12T06:26:03.157Z"
+  },
+  "bairesdev::desarrollador de software ios": {
+    "title": "Desarrollador de Software iOS",
+    "company": "BairesDev",
+    "score": 15,
+    "notified_at": "2026-12-12T06:26:03.165Z"
+  },
+  "caja los andes::ingeniero de software senior en java": {
+    "title": "Ingeniero de Software Senior en Java",
+    "company": "Caja Los Andes",
+    "score": 45,
+    "notified_at": "2026-12-12T06:26:03.168Z"
+  },
+  "leytonmedia::desarrollador/a de software": {
+    "title": "Desarrollador/a de Software",
+    "company": "LeytonMedia",
+    "score": 20,
+    "notified_at": "2026-12-12T06:26:04.084Z"
+  },
+  "vr group::desarrollador/a web": {
+    "title": "Desarrollador/a Web",
+    "company": "VR Group",
+    "score": 25,
+    "notified_at": "2026-12-12T06:26:04.088Z"
+  },
+  "ingenieria r&g spa::desarrollador/a web full stack (next.js / wordpress) – por proyecto, remoto": {
+    "title": "Desarrollador/a Web Full Stack (Next.js / WordPress) – Por proyecto, remoto",
+    "company": "Ingeniería R&G SpA",
+    "score": 45,
+    "notified_at": "2026-12-12T06:26:04.093Z"
   }
 }
