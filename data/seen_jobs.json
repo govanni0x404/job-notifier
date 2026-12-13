@@ -7582,5 +7582,23 @@
     "company": "Ingeniería R&G SpA",
     "score": 45,
     "notified_at": "2026-12-12T06:26:04.093Z"
+  },
+  "sii group chile::programador full stack (.net + angular)": {
+    "title": "Programador full stack (.Net + Angular)",
+    "company": "SII Group Chile",
+    "score": 30,
+    "notified_at": "2026-12-13T05:07:53.092Z"
+  },
+  "bairesdev::senior flutter & node.js engineer - remote work": {
+    "title": "Senior Flutter & Node.js Engineer - Remote Work",
+    "company": "BairesDev",
+    "score": 40,
+    "notified_at": "2026-12-13T05:08:00.413Z"
+  },
+  "tipartner consulting::analista programador pl sql": {
+    "title": "Analista Programador PL SQL",
+    "company": "TIPartner Consulting",
+    "score": 20,
+    "notified_at": "2026-12-13T05:08:02.250Z"
   }
 }
