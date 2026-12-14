@@ -7600,5 +7600,35 @@
     "company": "TIPartner Consulting",
     "score": 20,
     "notified_at": "2026-12-13T05:08:02.250Z"
+  },
+  "experis chile::programador full stack": {
+    "title": "Programador full stack",
+    "company": "Experis Chile",
+    "score": 25,
+    "notified_at": "2026-12-14T04:16:50.239Z"
+  },
+  "snout::desarrollador/a full stack (react native, next.js, nestjs) - hibrido o remoto latam · inicio enero 2027": {
+    "title": "Desarrollador/a Full Stack (React Native, Next.js, NestJS) - Híbrido o remoto LatAm · Inicio enero 2027",
+    "company": "Snout",
+    "score": 55,
+    "notified_at": "2026-12-14T04:16:50.252Z"
+  },
+  "easesores::analista desarollador python": {
+    "title": "Analista Desarollador Python",
+    "company": "EAsesores",
+    "score": 10,
+    "notified_at": "2026-12-14T04:17:12.699Z"
+  },
+  "ulvior::desarrollador/a .net de plataformas web e integraciones": {
+    "title": "Desarrollador/a .NET de Plataformas Web e Integraciones",
+    "company": "Ulvior",
+    "score": 20,
+    "notified_at": "2026-12-14T04:17:46.459Z"
+  },
+  "sonda::desarrollador de sw - division banca & seguros": {
+    "title": "Desarrollador de SW - División Banca & Seguros",
+    "company": "SONDA",
+    "score": 40,
+    "notified_at": "2026-12-14T04:17:46.463Z"
   }
 }
