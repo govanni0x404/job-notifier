@@ -7630,5 +7630,59 @@
     "company": "SONDA",
     "score": 40,
     "notified_at": "2026-12-14T04:17:46.463Z"
+  },
+  "3it::desarrollador(a) full stack senior (java + angular)": {
+    "title": "Desarrollador(a) Full Stack Senior (Java + Angular)",
+    "company": "3IT",
+    "score": 20,
+    "notified_at": "2026-12-15T10:40:31.257Z"
+  },
+  "qagent spa::desarrollador/a full-stack python + ia generativa": {
+    "title": "Desarrollador/a Full-Stack Python + IA Generativa",
+    "company": "QAgent Spa",
+    "score": 70,
+    "notified_at": "2026-12-15T10:40:31.270Z"
+  },
+  "larrainvial::desarrollador full stack senior": {
+    "title": "Desarrollador Full Stack Senior",
+    "company": "LarrainVial",
+    "score": 70,
+    "notified_at": "2026-12-15T10:40:31.277Z"
+  },
+  "ulvior::desarrollador full-stack senior": {
+    "title": "Desarrollador Full-Stack Senior",
+    "company": "Ulvior",
+    "score": 65,
+    "notified_at": "2026-12-15T10:40:31.284Z"
+  },
+  "bc tecnologia::desarrollador full-stack (node.js angular)": {
+    "title": "Desarrollador Full-Stack (Node.js Angular)",
+    "company": "BC Tecnología",
+    "score": 100,
+    "notified_at": "2026-12-15T10:40:34.479Z"
+  },
+  "leytonmedia::desarrollador software .net": {
+    "title": "Desarrollador Software .net",
+    "company": "LeytonMedia",
+    "score": 20,
+    "notified_at": "2026-12-15T10:40:38.535Z"
+  },
+  "stefanini latam::ssr / sr backend developer (java)": {
+    "title": "Ssr / Sr Backend Developer (Java)",
+    "company": "Stefanini LATAM",
+    "score": 20,
+    "notified_at": "2026-12-15T10:40:38.543Z"
+  },
+  "r y c consultores asociados::ingeniero desarrollo azure + net core + bbdd": {
+    "title": "Ingeniero Desarrollo Azure + Net Core + BBDD",
+    "company": "R y C Consultores Asociados",
+    "score": 15,
+    "notified_at": "2026-12-15T10:40:40.066Z"
+  },
+  "agtec servicios informaticos::desarrollador web junior": {
+    "title": "Desarrollador Web Junior",
+    "company": "AGtec Servicios Informáticos",
+    "score": 100,
+    "notified_at": "2026-12-15T10:40:40.074Z"
   }
 }
