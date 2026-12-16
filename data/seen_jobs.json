@@ -7732,5 +7732,41 @@
     "company": "Ingenieria informatica Kibernum S.A.",
     "score": 35,
     "notified_at": "2026-12-16T06:24:24.490Z"
+  },
+  "mk::desarrollador(a) full stack / hibrido 4x1": {
+    "title": "Desarrollador(a) Full Stack / Híbrido 4x1",
+    "company": "MK",
+    "score": 50,
+    "notified_at": "2026-12-16T21:35:43.511Z"
+  },
+  "ulvior::desarrollador full-stack junior | apps y servicios escalables": {
+    "title": "Desarrollador Full-Stack Junior | Apps y Servicios Escalables",
+    "company": "Ulvior",
+    "score": 40,
+    "notified_at": "2026-12-16T21:35:43.527Z"
+  },
+  "conkord::node js developer": {
+    "title": "Node JS Developer",
+    "company": "CONKORD",
+    "score": 55,
+    "notified_at": "2026-12-16T21:35:54.220Z"
+  },
+  "bc tecnologia::desarrollador/a full-stack vue.js / node.js": {
+    "title": "Desarrollador/a Full-Stack Vue.js / Node.js",
+    "company": "BC Tecnología",
+    "score": 75,
+    "notified_at": "2026-12-16T21:35:54.232Z"
+  },
+  "stefanini group::desarrollador backend senior .net + aws": {
+    "title": "Desarrollador Backend Senior .NET + AWS",
+    "company": "Stefanini Group",
+    "score": 20,
+    "notified_at": "2026-12-16T21:36:00.732Z"
+  },
+  "feynix ai::desarrollador de soluciones digitales 2 - desarrollador de soluciones digitales": {
+    "title": "Desarrollador de Soluciones Digitales 2 - Desarrollador de Soluciones Digitales",
+    "company": "Feynix AI",
+    "score": 20,
+    "notified_at": "2026-12-16T21:36:03.911Z"
   }
 }
