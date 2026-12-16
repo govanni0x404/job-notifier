@@ -7684,5 +7684,53 @@
     "company": "AGtec Servicios Informáticos",
     "score": 100,
     "notified_at": "2026-12-15T10:40:40.074Z"
+  },
+  "confidencial::software engineer full stack .net core react": {
+    "title": "Software Engineer Full Stack .NET Core React",
+    "company": "CONFIDENCIAL",
+    "score": 80,
+    "notified_at": "2026-12-16T06:24:19.258Z"
+  },
+  "adecco chile::analista programador / $1.200.000 - santiago": {
+    "title": "Analista Programador / $1.200.000 - Santiago",
+    "company": "Adecco Chile",
+    "score": 20,
+    "notified_at": "2026-12-16T06:24:21.364Z"
+  },
+  "empresa confidencial::analista de sistemas": {
+    "title": "Analista de Sistemas",
+    "company": "Empresa confidencial",
+    "score": 10,
+    "notified_at": "2026-12-16T06:24:21.368Z"
+  },
+  "agilistik::desarrollador java y react": {
+    "title": "Desarrollador Java y React",
+    "company": "AGILISTIK",
+    "score": 70,
+    "notified_at": "2026-12-16T06:24:22.503Z"
+  },
+  "agilistik::desarrollador mobile y web (react)": {
+    "title": "Desarrollador Mobile y Web (React)",
+    "company": "AGILISTIK",
+    "score": 70,
+    "notified_at": "2026-12-16T06:24:22.515Z"
+  },
+  "confidencial::programador fullstack .net core y react": {
+    "title": "Programador Fullstack .Net core y React",
+    "company": "Confidencial",
+    "score": 80,
+    "notified_at": "2026-12-16T06:24:24.480Z"
+  },
+  "vyogaming::programador": {
+    "title": "PROGRAMADOR",
+    "company": "VYOGAMING",
+    "score": 15,
+    "notified_at": "2026-12-16T06:24:24.485Z"
+  },
+  "ingenieria informatica kibernum s.a.::desarrollador de automatizacion de procesos": {
+    "title": "Desarrollador de Automatización de Procesos",
+    "company": "Ingenieria informatica Kibernum S.A.",
+    "score": 35,
+    "notified_at": "2026-12-16T06:24:24.490Z"
   }
 }
