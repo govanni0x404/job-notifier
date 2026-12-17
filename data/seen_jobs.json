@@ -7768,5 +7768,41 @@
     "company": "Feynix AI",
     "score": 20,
     "notified_at": "2026-12-16T21:36:03.911Z"
+  },
+  "grupo k::desarrollador(a) full stack": {
+    "title": "Desarrollador(a) Full Stack",
+    "company": "Grupo K",
+    "score": 50,
+    "notified_at": "2026-12-17T18:15:53.942Z"
+  },
+  "importante empresa del sector::desarrollador full stack.net core / react": {
+    "title": "Desarrollador Full Stack.NET Core / React",
+    "company": "Importante empresa del sector",
+    "score": 80,
+    "notified_at": "2026-12-17T18:15:53.948Z"
+  },
+  "webclass::ingeniero/a de software senior (full stack and mobile)": {
+    "title": "Ingeniero/a de Software Senior (Full Stack and Mobile)",
+    "company": "WebClass",
+    "score": 80,
+    "notified_at": "2026-12-17T18:15:53.956Z"
+  },
+  "hdi seguros chile::analista programador": {
+    "title": "Analista Programador",
+    "company": "HDI Seguros Chile",
+    "score": 25,
+    "notified_at": "2026-12-17T18:15:57.420Z"
+  },
+  "fgs brands::desarrollador fullstack sr": {
+    "title": "Desarrollador FullStack SR",
+    "company": "FGS Brands",
+    "score": 90,
+    "notified_at": "2026-12-17T18:15:59.659Z"
+  },
+  "stefanini latam::analista desarrollador oracle": {
+    "title": "Analista Desarrollador Oracle",
+    "company": "Stefanini LATAM",
+    "score": 15,
+    "notified_at": "2026-12-17T18:16:01.688Z"
   }
 }
