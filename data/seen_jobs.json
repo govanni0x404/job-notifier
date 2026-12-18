@@ -7804,5 +7804,53 @@
     "company": "Stefanini LATAM",
     "score": 15,
     "notified_at": "2026-12-17T18:16:01.688Z"
+  },
+  "falabella retail chile::desarrollador fullstack f retail": {
+    "title": "Desarrollador FullStack F Retail",
+    "company": "Falabella Retail Chile",
+    "score": 90,
+    "notified_at": "2026-12-18T18:00:18.558Z"
+  },
+  "tata consultancy services::desarrollador(a) backend | python & fastapi (contrato indefinido)": {
+    "title": "Desarrollador(a) Backend | Python & FastAPI (contrato indefinido)",
+    "company": "Tata Consultancy Services",
+    "score": 55,
+    "notified_at": "2026-12-18T18:00:18.575Z"
+  },
+  "stefanini::backend developer (node.js / typescript)": {
+    "title": "Backend Developer (Node.js / TypeScript)",
+    "company": "Stefanini",
+    "score": 50,
+    "notified_at": "2026-12-18T18:00:21.804Z"
+  },
+  "kibernum::full stack .net/angular/node.js – proyecto de 4 meses (hibrido)": {
+    "title": "Full Stack .NET/Angular/Node.js – Proyecto de 4 meses (Híbrido)",
+    "company": "Kibernum",
+    "score": 45,
+    "notified_at": "2026-12-18T18:00:21.819Z"
+  },
+  "perceptual consultores::desarrollador senior nodejs y typescript 20+-huechuraba- hibrido": {
+    "title": "Desarrollador Senior NodeJs y TypeScript 20+-Huechuraba- HIBRIDO",
+    "company": "Perceptual Consultores",
+    "score": 100,
+    "notified_at": "2026-12-18T18:00:21.825Z"
+  },
+  "stefanini group::desarrollador backend python senior": {
+    "title": "Desarrollador Backend Python Senior",
+    "company": "Stefanini Group",
+    "score": 60,
+    "notified_at": "2026-12-18T18:00:26.152Z"
+  },
+  "jobgether::software engineer, full-stack (react / typescript + java)": {
+    "title": "Software Engineer, Full-stack (React / TypeScript + Java)",
+    "company": "Jobgether",
+    "score": 50,
+    "notified_at": "2026-12-18T18:00:26.162Z"
+  },
+  "ulvior::desarrollador mobile y web (react)": {
+    "title": "Desarrollador Mobile y Web (React)",
+    "company": "Ulvior",
+    "score": 70,
+    "notified_at": "2026-12-18T18:00:27.867Z"
   }
 }
