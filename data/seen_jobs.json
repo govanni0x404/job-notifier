@@ -7894,5 +7894,29 @@
     "company": "SERGIO ESCOBAR Y CIA LIMITADA",
     "score": 60,
     "notified_at": "2026-12-19T17:29:47.890Z"
+  },
+  "empresa confidencial::programador full stack": {
+    "title": "Programador full stack",
+    "company": "Empresa confidencial",
+    "score": 35,
+    "notified_at": "2026-12-20T17:39:17.418Z"
+  },
+  "haibu solutions::desarrollador fullstack backend nestjs-tscript / cloud native aws": {
+    "title": "Desarrollador Fullstack Backend NestJS-TScript / Cloud Native AWS",
+    "company": "Haibu Solutions",
+    "score": 70,
+    "notified_at": "2026-12-20T17:39:17.433Z"
+  },
+  "randstad::analista/desarrollador rpa": {
+    "title": "Analista/Desarrollador RPA",
+    "company": "Randstad",
+    "score": 15,
+    "notified_at": "2026-12-20T17:39:28.659Z"
+  },
+  "ps grupo hunting::desarrollador/a .net – proyecto 6 meses": {
+    "title": "Desarrollador/a .NET – Proyecto 6 meses",
+    "company": "PS GRUPO HUNTING",
+    "score": 15,
+    "notified_at": "2026-12-20T17:39:30.377Z"
   }
 }
