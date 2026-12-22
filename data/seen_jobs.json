@@ -7918,5 +7918,47 @@
     "company": "PS GRUPO HUNTING",
     "score": 15,
     "notified_at": "2026-12-20T17:39:30.377Z"
+  },
+  "evertec::full stack developer specialist": {
+    "title": "Full Stack Developer Specialist",
+    "company": "Evertec",
+    "score": 20,
+    "notified_at": "2026-12-22T19:51:11.704Z"
+  },
+  "bluelight consulting::full stack and backend nodejs typescript/javascript engineer (senior) - remote, latin america": {
+    "title": "Full Stack and Backend NodeJS TypeScript/JavaScript Engineer (Senior) - Remote, Latin America",
+    "company": "Bluelight Consulting",
+    "score": 100,
+    "notified_at": "2026-12-22T19:51:13.466Z"
+  },
+  "asesores y consultores en informatica felipe adolfo carrasco perez e.i.r.l.::practica en desarrollo de software": {
+    "title": "Práctica en Desarrollo de Software",
+    "company": "ASESORES Y CONSULTORES EN INFORMÁTICA FELIPE ADOLFO CARRASCO PÉREZ E.I.R.L.",
+    "score": 30,
+    "notified_at": "2026-12-22T19:51:15.180Z"
+  },
+  "sociedad suazo y araya ltda::practica - area informatica": {
+    "title": "PRÁCTICA - ÁREA INFORMATICA",
+    "company": "SOCIEDAD SUAZO Y ARAYA LTDA",
+    "score": 0,
+    "notified_at": "2026-12-22T19:51:15.242Z"
+  },
+  "bctecnologia::tech lead – desarrollo de software + ia agentica - remoto": {
+    "title": "Tech Lead  – Desarrollo de Software + IA Agéntica - Remoto",
+    "company": "BCTecnología",
+    "score": 0,
+    "notified_at": "2026-12-22T19:51:19.910Z"
+  },
+  "clinica las condes s.a::programador junior": {
+    "title": "Programador Junior",
+    "company": "Clínica Las Condes S.A",
+    "score": 15,
+    "notified_at": "2026-12-22T19:51:21.530Z"
+  },
+  "grupo tawa::programador/a y soporte informatico – reemplazo": {
+    "title": "Programador/a y Soporte Informático – Reemplazo",
+    "company": "Grupo Tawa",
+    "score": 15,
+    "notified_at": "2026-12-22T19:51:21.535Z"
   }
 }
