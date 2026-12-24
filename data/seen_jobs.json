@@ -8002,5 +8002,41 @@
     "company": "Suncast",
     "score": 40,
     "notified_at": "2026-12-23T19:30:24.424Z"
+  },
+  "abenis::desarrolladores full stack .net - experiencia en ia": {
+    "title": "Desarrolladores Full Stack .NET - Experiencia en IA",
+    "company": "Abenis",
+    "score": 20,
+    "notified_at": "2026-12-24T19:27:24.543Z"
+  },
+  "bancochile::full-stack java": {
+    "title": "Full-Stack Java",
+    "company": "Bancochile",
+    "score": 0,
+    "notified_at": "2026-12-24T19:27:24.548Z"
+  },
+  "instituto profesional iacc::desarrollador/a fullstack": {
+    "title": "Desarrollador/a Fullstack",
+    "company": "Instituto Profesional IACC",
+    "score": 65,
+    "notified_at": "2026-12-24T19:27:24.556Z"
+  },
+  "conkord::desarrollador nodejs semi senior": {
+    "title": "Desarrollador NodeJS Semi Senior",
+    "company": "CONKORD",
+    "score": 70,
+    "notified_at": "2026-12-24T19:27:26.447Z"
+  },
+  "kibernum s.a.::desarrollador backend python aws ia": {
+    "title": "Desarrollador Backend Python AWS IA",
+    "company": "KIBERNUM S.A.",
+    "score": 50,
+    "notified_at": "2026-12-24T19:27:30.100Z"
+  },
+  "kibernum s.a.::desarrollador backend .net zendesk": {
+    "title": "Desarrollador backend .net Zendesk",
+    "company": "KIBERNUM S.A.",
+    "score": 35,
+    "notified_at": "2026-12-24T19:27:31.724Z"
   }
 }
