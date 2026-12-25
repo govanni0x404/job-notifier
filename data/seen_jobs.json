@@ -8038,5 +8038,47 @@
     "company": "KIBERNUM S.A.",
     "score": 35,
     "notified_at": "2026-12-24T19:27:31.724Z"
+  },
+  "ulvior::desarrollador full-stack junior | innovacion desde cero": {
+    "title": "Desarrollador Full-Stack Junior | Innovación desde Cero",
+    "company": "Ulvior",
+    "score": 20,
+    "notified_at": "2026-12-25T19:14:36.034Z"
+  },
+  "kova corp::senior backend engineer - node.js, aws, rest apis (remote/hybrid)": {
+    "title": "Senior Backend Engineer - Node.js, AWS, REST APIs (Remote/Hybrid)",
+    "company": "KOVA Corp",
+    "score": 55,
+    "notified_at": "2026-12-25T19:14:37.275Z"
+  },
+  "valio::analista programador/a middle (php laravel / java)": {
+    "title": "Analista Programador/a Middle (PHP Laravel / Java)",
+    "company": "Valio",
+    "score": 80,
+    "notified_at": "2026-12-25T19:14:39.180Z"
+  },
+  "emplea x chile::practicante analista informatico": {
+    "title": "PRACTICANTE ANALISTA INFORMATICO",
+    "company": "Emplea X Chile",
+    "score": 5,
+    "notified_at": "2026-12-25T19:14:39.189Z"
+  },
+  "dynamic devs::desarrollador/a back-end (java/python)": {
+    "title": "Desarrollador/a Back-end (Java/Python)",
+    "company": "Dynamic Devs",
+    "score": 30,
+    "notified_at": "2026-12-25T19:14:40.114Z"
+  },
+  "ulvior::software developer con agentes de ia": {
+    "title": "Software Developer con Agentes de IA",
+    "company": "Ulvior",
+    "score": 45,
+    "notified_at": "2026-12-25T19:14:40.127Z"
+  },
+  "socius spa::developer mobile": {
+    "title": "Developer Mobile",
+    "company": "Socius SPA",
+    "score": 20,
+    "notified_at": "2026-12-25T19:14:40.136Z"
   }
 }
