@@ -8080,5 +8080,59 @@
     "company": "Socius SPA",
     "score": 20,
     "notified_at": "2026-12-25T19:14:40.136Z"
+  },
+  "bice vida::developer full-stack": {
+    "title": "Developer Full-Stack",
+    "company": "BICE VIDA",
+    "score": 30,
+    "notified_at": "2026-12-26T17:57:51.688Z"
+  },
+  "bctecnologia::desarrollador full stack - remoto": {
+    "title": "Desarrollador Full Stack - Remoto",
+    "company": "BCTecnología",
+    "score": 100,
+    "notified_at": "2026-12-26T17:57:51.694Z"
+  },
+  "bancochile::fullstack developer": {
+    "title": "Fullstack Developer",
+    "company": "Bancochile",
+    "score": 15,
+    "notified_at": "2026-12-26T17:57:51.702Z"
+  },
+  "advise s.a.::analista programador qa con experiencia en plataforma empresarial": {
+    "title": "Analista Programador QA con experiencia en plataforma empresarial",
+    "company": "Advise S.A.",
+    "score": 15,
+    "notified_at": "2026-12-26T17:57:55.072Z"
+  },
+  "sermaluc::tecnico de bodega informatica": {
+    "title": "Técnico de Bodega Informática",
+    "company": "Sermaluc",
+    "score": 0,
+    "notified_at": "2026-12-26T17:57:55.084Z"
+  },
+  "applaudo::java engineer (spring boot)": {
+    "title": "Java Engineer (Spring Boot)",
+    "company": "Applaudo",
+    "score": 25,
+    "notified_at": "2026-12-26T17:57:56.377Z"
+  },
+  "aliantec::sr. ios software engineer - chile": {
+    "title": "Sr. iOS Software Engineer - Chile",
+    "company": "Aliantec",
+    "score": 5,
+    "notified_at": "2026-12-26T17:57:56.383Z"
+  },
+  "coopercarab::programador web": {
+    "title": "Programador Web",
+    "company": "Coopercarab",
+    "score": 60,
+    "notified_at": "2026-12-26T17:57:58.032Z"
+  },
+  "bairesdev::desarrollador ios senior | 100% remoto y horario flexible": {
+    "title": "Desarrollador iOS Senior | 100% Remoto y Horario Flexible",
+    "company": "BairesDev",
+    "score": 15,
+    "notified_at": "2026-12-26T17:57:58.044Z"
   }
 }
