@@ -8134,5 +8134,47 @@
     "company": "BairesDev",
     "score": 15,
     "notified_at": "2026-12-26T17:57:58.044Z"
+  },
+  "apiux tech::desarrollador/a fullstack senior! 💻🏦": {
+    "title": "Desarrollador/a Fullstack Senior! 💻🏦",
+    "company": "Apiux Tech",
+    "score": 75,
+    "notified_at": "2026-12-27T18:23:48.624Z"
+  },
+  "jobgether::desarrollador fullstack java": {
+    "title": "Desarrollador FullStack Java",
+    "company": "Jobgether",
+    "score": 30,
+    "notified_at": "2026-12-27T18:23:48.636Z"
+  },
+  "experis::analista de aseguramiento de la calidad de software": {
+    "title": "Analista de aseguramiento de la calidad de software",
+    "company": "Experis",
+    "score": 10,
+    "notified_at": "2026-12-27T18:23:52.114Z"
+  },
+  "stefanini latam::desarrollador fullstack sr (java)": {
+    "title": "Desarrollador Fullstack Sr (Java)",
+    "company": "Stefanini LATAM",
+    "score": 30,
+    "notified_at": "2026-12-27T18:23:53.696Z"
+  },
+  "dynamic devs::desarrollador/a front-end (react/angular)": {
+    "title": "Desarrollador/a Front-end (React/angular)",
+    "company": "Dynamic Devs",
+    "score": 70,
+    "notified_at": "2026-12-27T18:23:53.707Z"
+  },
+  "consitor reclutamiento::programador movil con experiencia flutter (remoto)": {
+    "title": "Programador móvil con experiencia flutter (remoto)",
+    "company": "Consitor reclutamiento",
+    "score": 15,
+    "notified_at": "2026-12-27T18:23:55.273Z"
+  },
+  "ulvior::desarrollador full-stack (react, python, django)": {
+    "title": "Desarrollador Full-Stack (React, Python, Django)",
+    "company": "Ulvior",
+    "score": 85,
+    "notified_at": "2026-12-27T18:23:55.283Z"
   }
 }
