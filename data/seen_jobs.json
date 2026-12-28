@@ -8176,5 +8176,59 @@
     "company": "Ulvior",
     "score": 85,
     "notified_at": "2026-12-27T18:23:55.283Z"
+  },
+  "banco de chile::fullstack developer": {
+    "title": "Fullstack Developer",
+    "company": "Banco de Chile",
+    "score": 70,
+    "notified_at": "2026-12-28T23:16:20.927Z"
+  },
+  "huenei it services::desarrollador full stack junior | angular + .net": {
+    "title": "Desarrollador Full Stack Junior | Angular + .NET",
+    "company": "Huenei IT Services",
+    "score": 35,
+    "notified_at": "2026-12-28T23:16:20.932Z"
+  },
+  "kibernum s.a.::desarrollador backend (typescript / nestjs / microservicios)": {
+    "title": "Desarrollador Backend (TypeScript / NestJS / Microservicios)",
+    "company": "KIBERNUM S.A.",
+    "score": 60,
+    "notified_at": "2026-12-28T23:16:25.079Z"
+  },
+  "banco de chile::practica profesional - analista programador": {
+    "title": "Práctica Profesional - Analista Programador",
+    "company": "Banco de Chile",
+    "score": 25,
+    "notified_at": "2026-12-28T23:16:26.605Z"
+  },
+  "tigabytes_cl::desarrolladores/as java backend (jr / semi-senior / senior)": {
+    "title": "Desarrolladores/as Java Backend (Jr / Semi-Senior / Senior)",
+    "company": "Tigabytes_CL",
+    "score": 25,
+    "notified_at": "2026-12-28T23:16:27.872Z"
+  },
+  "abenis::desarrolladores .net / experiencia en ia": {
+    "title": "Desarrolladores .NET / Experiencia en IA",
+    "company": "Abenis",
+    "score": 20,
+    "notified_at": "2026-12-28T23:16:27.876Z"
+  },
+  "tata consultancy services::senior java developer | java, spring boot & aws (contrato indefinido)": {
+    "title": "Senior Java Developer | Java, Spring Boot & AWS (contrato indefinido)",
+    "company": "Tata Consultancy Services",
+    "score": 90,
+    "notified_at": "2026-12-28T23:16:27.879Z"
+  },
+  "experis::programador de software junior - presencial - santiago, chile": {
+    "title": "PROGRAMADOR DE SOFTWARE JUNIOR - PRESENCIAL - SANTIAGO, CHILE",
+    "company": "Experis",
+    "score": 25,
+    "notified_at": "2026-12-28T23:16:30.511Z"
+  },
+  "consitor reclutamiento::programador movil con 2 anos de experiencia flutter (remoto)": {
+    "title": "Programador móvil con 2 años de experiencia flutter (remoto)",
+    "company": "Consitor reclutamiento",
+    "score": 15,
+    "notified_at": "2026-12-28T23:16:30.515Z"
   }
 }
