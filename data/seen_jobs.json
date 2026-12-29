@@ -8230,5 +8230,23 @@
     "company": "Consitor reclutamiento",
     "score": 15,
     "notified_at": "2026-12-28T23:16:30.515Z"
+  },
+  "ingenieria informatica kibernum s.a.::desarrollador backend senior node.js": {
+    "title": "Desarrollador Backend Senior Node.js",
+    "company": "Ingenieria informatica Kibernum S.A.",
+    "score": 65,
+    "notified_at": "2026-12-29T20:40:44.424Z"
+  },
+  "tinet s.a.::developer front end web senior": {
+    "title": "Developer Front End Web Senior",
+    "company": "TINET S.A.",
+    "score": 80,
+    "notified_at": "2026-12-29T20:40:48.842Z"
+  },
+  "falabella financiero::full stack software engineer": {
+    "title": "Full Stack Software Engineer",
+    "company": "Falabella Financiero",
+    "score": 100,
+    "notified_at": "2026-12-29T20:40:48.852Z"
   }
 }
