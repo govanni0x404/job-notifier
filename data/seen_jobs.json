@@ -8248,5 +8248,65 @@
     "company": "Falabella Financiero",
     "score": 100,
     "notified_at": "2026-12-29T20:40:48.852Z"
+  },
+  "stefanini latam::desarrollador/a full stack senior (java)": {
+    "title": "Desarrollador/a Full Stack Senior (Java)",
+    "company": "Stefanini LATAM",
+    "score": 30,
+    "notified_at": "2026-12-30T23:49:24.671Z"
+  },
+  "stefanini latam::desarrollador/a full stack senior": {
+    "title": "Desarrollador/a Full Stack Senior",
+    "company": "Stefanini LATAM",
+    "score": 30,
+    "notified_at": "2026-12-30T23:49:24.772Z"
+  },
+  "factor it::full-stack senior – java/ salesforce maketing cloud": {
+    "title": "Full-Stack Senior – Java/ Salesforce Maketing Cloud",
+    "company": "Factor IT",
+    "score": 40,
+    "notified_at": "2026-12-30T23:49:24.830Z"
+  },
+  "factor it::senior backend engineer | java, node.js": {
+    "title": "Senior Backend Engineer | Java, Node.js",
+    "company": "Factor IT",
+    "score": 55,
+    "notified_at": "2026-12-30T23:49:27.131Z"
+  },
+  "detacoop cooperativa de ahorro y credito::practica desarrollador base de datos": {
+    "title": "Práctica desarrollador base de datos",
+    "company": "Detacoop Cooperativa de Ahorro y Crédito",
+    "score": 20,
+    "notified_at": "2026-12-30T23:49:31.265Z"
+  },
+  "i municipalidad de san ramon::oferta de practica profesional | informatica y tecnologias de la informacion": {
+    "title": "OFERTA DE PRÁCTICA PROFESIONAL | INFORMÁTICA Y TECNOLOGÍAS DE LA INFORMACIÓN",
+    "company": "I MUNICIPALIDAD DE SAN RAMON",
+    "score": 0,
+    "notified_at": "2026-12-30T23:49:31.277Z"
+  },
+  "kibernum::desarrollador backend java": {
+    "title": "Desarrollador Backend Java",
+    "company": "Kibernum",
+    "score": 90,
+    "notified_at": "2026-12-30T23:49:33.302Z"
+  },
+  "experis chile::desarrollador de front-end": {
+    "title": "Desarrollador de front-end",
+    "company": "Experis Chile",
+    "score": 30,
+    "notified_at": "2026-12-30T23:49:33.307Z"
+  },
+  "ntt data europe & latam::practica en desarrollo de software e inteligencia artificial": {
+    "title": "Práctica en Desarrollo de Software e Inteligencia Artificial",
+    "company": "NTT DATA Europe & Latam",
+    "score": 5,
+    "notified_at": "2026-12-30T23:49:33.311Z"
+  },
+  "peopleforce::desarrollador full stack junior | angular + .net": {
+    "title": "Desarrollador Full Stack Junior | Angular + .NET",
+    "company": "PeopleForce",
+    "score": 35,
+    "notified_at": "2026-12-30T23:49:35.500Z"
   }
 }
