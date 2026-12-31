@@ -8308,5 +8308,71 @@
     "company": "PeopleForce",
     "score": 35,
     "notified_at": "2026-12-30T23:49:35.500Z"
+  },
+  "eva-learning::desarrollador/a full stack angular": {
+    "title": "Desarrollador/a Full Stack ANGULAR",
+    "company": "EVA-Learning",
+    "score": 20,
+    "notified_at": "2026-12-31T20:27:49.992Z"
+  },
+  "kibernum::programador full stack": {
+    "title": "Programador full stack",
+    "company": "Kibernum",
+    "score": 95,
+    "notified_at": "2026-12-31T20:27:49.996Z"
+  },
+  "42labs::full-stack developer (angular + java)": {
+    "title": "Full-Stack Developer (Angular + Java)",
+    "company": "42Labs",
+    "score": 20,
+    "notified_at": "2026-12-31T20:27:50.002Z"
+  },
+  "avos tech | chile::ingeniero/a full stack semi senior": {
+    "title": "Ingeniero/a Full Stack Semi Senior",
+    "company": "AVOS Tech | Chile",
+    "score": 55,
+    "notified_at": "2026-12-31T20:27:50.011Z"
+  },
+  "factor it::back-end senior java / node.js": {
+    "title": "Back-end Senior Java / Node.js",
+    "company": "Factor IT",
+    "score": 45,
+    "notified_at": "2026-12-31T20:28:04.856Z"
+  },
+  "aliantec - crunchbase company profile & funding::node.js developer - chile": {
+    "title": "Node.js Developer - Chile",
+    "company": "Aliantec - Crunchbase Company Profile & Funding",
+    "score": 50,
+    "notified_at": "2026-12-31T20:28:04.865Z"
+  },
+  "softgroup servicios computacionales limitada.::analista desarrollador semi senior full stack – santiago centro": {
+    "title": "Analista Desarrollador Semi Senior Full Stack – Santiago Centro",
+    "company": "SoftGroup Servicios Computacionales limitada.",
+    "score": 45,
+    "notified_at": "2026-12-31T20:28:07.305Z"
+  },
+  "kibernum::software engineer senior": {
+    "title": "Software Engineer Senior",
+    "company": "Kibernum",
+    "score": 55,
+    "notified_at": "2026-12-31T20:28:10.313Z"
+  },
+  "kibernum s.a.::desarrollador/a backend java 17/21": {
+    "title": "Desarrollador/a Backend Java 17/21",
+    "company": "KIBERNUM S.A.",
+    "score": 90,
+    "notified_at": "2026-12-31T20:28:10.321Z"
+  },
+  "ingenieria informatica kibernum s.a.::desarrollador backend java aws": {
+    "title": "Desarrollador Backend Java AWS",
+    "company": "Ingenieria informatica Kibernum S.A.",
+    "score": 90,
+    "notified_at": "2026-12-31T20:28:10.325Z"
+  },
+  "kibernum::desarrollador/a backend java 17/21": {
+    "title": "Desarrollador/a Backend Java 17/21",
+    "company": "Kibernum",
+    "score": 90,
+    "notified_at": "2026-12-31T20:28:11.795Z"
   }
 }
