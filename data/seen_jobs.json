@@ -8374,5 +8374,59 @@
     "company": "Kibernum",
     "score": 90,
     "notified_at": "2026-12-31T20:28:11.795Z"
+  },
+  "adecco::ingeniero de desarrollo full stack – java, santiago, modalidad hibrida": {
+    "title": "Ingeniero de Desarrollo Full Stack – Java, Santiago, Modalidad Híbrida",
+    "company": "Adecco",
+    "score": 90,
+    "notified_at": "2027-01-01T20:44:00.594Z"
+  },
+  "eva-learning::full stack angular /java": {
+    "title": "Full Stack ANGULAR /JAVA",
+    "company": "EVA-Learning",
+    "score": 20,
+    "notified_at": "2027-01-01T20:44:00.600Z"
+  },
+  "3it::desarrollador full stack java | reemplazo 2 meses": {
+    "title": "Desarrollador Full Stack Java | Reemplazo 2 meses",
+    "company": "3IT",
+    "score": 15,
+    "notified_at": "2027-01-01T20:44:00.604Z"
+  },
+  "importante empresa del sector turistico y transporte::desarrolador full stack": {
+    "title": "Desarrolador Full Stack",
+    "company": "Importante empresa del sector turistico y transporte",
+    "score": 20,
+    "notified_at": "2027-01-01T20:44:00.612Z"
+  },
+  "kibernum s.a.::desarrollador backend node.js / .net": {
+    "title": "Desarrollador Backend Node.js / .NET",
+    "company": "KIBERNUM S.A.",
+    "score": 55,
+    "notified_at": "2027-01-01T20:44:02.712Z"
+  },
+  "coopelan ltda.::analista programador - los angeles": {
+    "title": "ANALISTA PROGRAMADOR - LOS ÁNGELES",
+    "company": "COOPELAN LTDA.",
+    "score": 15,
+    "notified_at": "2027-01-01T20:44:03.851Z"
+  },
+  "kibernum s.a::desarrollo fullstack": {
+    "title": "Desarrollo FullStack",
+    "company": "Kibernum S.A",
+    "score": 95,
+    "notified_at": "2027-01-01T20:44:06.879Z"
+  },
+  "nubistalia spa::software developer": {
+    "title": "Software Developer",
+    "company": "Nubistalia SpA",
+    "score": 15,
+    "notified_at": "2027-01-01T20:44:06.887Z"
+  },
+  "laravel llc.::desarrolladores full stack senior - experiencia en java y php": {
+    "title": "Desarrolladores Full Stack Senior - Experiencia en Java y PHP",
+    "company": "Laravel LLC.",
+    "score": 60,
+    "notified_at": "2027-01-01T20:44:10.175Z"
   }
 }
